@@ -4,7 +4,7 @@ import Button from "../UI/Button";
 export default function Hero() {
   return (
     <section>
-      <div className=" h-120 relative">
+      <div className=" h-100 relative">
         <img
           className="object-cover h-full w-screen"
           src="https://images.unsplash.com/photo-1681505531034-8d67054e07f6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
